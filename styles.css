@@ -577,42 +577,6 @@ footer{
 .activate .link-soon{ color: var(--cream-dim); font-style: italic; }
 
 /* ---------- December workshops ---------- */
-.section-head .lede{
-  font-family: 'Fraunces', Georgia, serif;
-  font-style: italic;
-  font-size: clamp(1.1rem, 2.2vw, 1.3rem);
-  color: var(--gold);
-}
-.format-list{
-  list-style: none;
-  margin: 0 0 32px;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.format-list li{
-  padding: 20px 24px;
-  border-left: 1px solid var(--line);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.format-list li:first-child{ border-left: none; padding-left: 0; }
-.format-list strong{ font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.1rem; color: var(--gold); }
-.format-list span{ font-size: 0.88rem; line-height: 1.55; color: var(--cream-dim); }
-@media (max-width: 900px){
-  .format-list{ grid-template-columns: repeat(2, 1fr); }
-  .format-list li:nth-child(odd){ border-left: none; padding-left: 0; }
-  .format-list li:nth-child(n+3){ border-top: 1px solid var(--line); }
-}
-@media (max-width: 480px){
-  .format-list{ grid-template-columns: 1fr; }
-  .format-list li{ border-left: none; padding: 14px 0; }
-  .format-list li + li{ border-top: 1px solid var(--line); }
-}
-
 .small-print{ margin-top: 28px; }
 .small-print .price-head{ margin-top: 0; }
 .small-print ul{ margin: 0; padding-left: 18px; }
@@ -670,19 +634,8 @@ footer{
 .activate{ margin: 18px 0 0; font-size: 0.88rem; color: var(--cream-dim); }
 .activate a{ color: var(--gold); }
 
-/* ---------- Booking cards (December) ---------- */
-.booking-card .date-badge{ width: 92px; }
-.booking-card .day-range{ font-size: 1.7rem; white-space: nowrap; }
-.booking-card .date-info{ min-width: 0; }
-.booking-card .date-logo{ flex-shrink: 1; min-width: 0; max-width: 24%; height: auto; max-height: 44px; }
-.date-info .card-price{ margin-top: 10px; color: var(--cream-dim); }
-.date-info .card-price strong{ font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.35rem; color: var(--gold); margin-right: 2px; }
-.btn-sm{ padding: 10px 18px; font-size: 0.78rem; margin-top: 14px; }
-.date-info .card-note{ margin-top: 10px; font-size: 0.82rem; opacity: 0.85; }
+.dates-grid-3{ grid-template-columns: 1fr; gap: 12px; }
+.dates-grid-3 .date-logo{ align-self: flex-start; }
 @media (max-width: 520px){
-  .booking-card .date-badge{ width: 78px; }
-  .booking-card .day-range{ font-size: 1.4rem; }
-  .booking-card .date-logo{ height: 22px; width: auto; max-width: none; }
-  .booking-card:has(.date-logo) .date-info h3{ padding-right: 64px; }
+  .dates-grid-3 .date-logo{ height: 22px; width: auto; max-width: none; }
 }
-.nowrap{ white-space: nowrap; }
