@@ -613,58 +613,6 @@ footer{
   .format-list li + li{ border-top: 1px solid var(--line); }
 }
 
-.event-grid{
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-@media (max-width: 760px){ .event-grid{ grid-template-columns: 1fr; } }
-.event-card{
-  border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  padding: 28px;
-  background: var(--brown-mid);
-  display: flex;
-  flex-direction: column;
-}
-.event-head{ display: flex; gap: 20px; align-items: flex-start; margin-bottom: 22px; }
-.event-head .date-badge{ width: auto; min-width: 68px; }
-.event-head .date-badge .day{ white-space: nowrap; }
-.event-label{
-  font-size: 0.74rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--gold-dim);
-  margin: 0 0 10px;
-}
-.times{ list-style: none; margin: 0 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.times li{
-  padding: 7px 12px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  font-size: 0.88rem;
-  color: var(--cream);
-  font-variant-numeric: tabular-nums;
-}
-.event-price{ margin: 0 0 20px; color: var(--cream-dim); font-size: 0.92rem; }
-.event-price .amount{ font-family: 'Fraunces', Georgia, serif; font-size: 2rem; color: var(--gold); margin-right: 4px; }
-.event-btn{ align-self: flex-start; margin-top: auto; }
-.event-note{ margin: 14px 0 0; font-size: 0.86rem; color: var(--cream-dim); line-height: 1.55; }
-.event-partner{ margin: 8px 0 0; font-size: 0.86rem; color: var(--cream-dim); }
-.event-partner strong{ color: var(--cream); font-weight: 500; }
-@media (max-width: 520px){
-  .event-card{ padding: 20px; }
-  .event-head{ position: relative; gap: 16px; }
-  .event-head .date-badge{ min-width: 56px; padding-right: 14px; }
-  .event-head .date-badge .day{ font-size: 2rem; }
-  .event-head .date-logo{ top: 0; right: 0; }
-  .event-btn{ width: 100%; }
-}
-.event-head .date-info{ flex: 1; }
-@media (max-width: 520px){
-  .event-head:has(.date-logo) .date-info h3{ padding-right: 60px; }
-}
-
 .small-print{ margin-top: 28px; }
 .small-print .price-head{ margin-top: 0; }
 .small-print ul{ margin: 0; padding-left: 18px; }
@@ -721,6 +669,20 @@ footer{
 .conditions li{ font-size: 0.86rem; line-height: 1.6; color: var(--cream-dim); margin-bottom: 4px; }
 .activate{ margin: 18px 0 0; font-size: 0.88rem; color: var(--cream-dim); }
 .activate a{ color: var(--gold); }
-.event-head .date-info{ min-width: 0; }
-.event-head .date-logo{ flex-shrink: 1; min-width: 0; max-width: 28%; height: auto; max-height: 44px; }
-@media (max-width: 520px){ .event-head .date-logo{ height: 22px; width: auto; max-width: none; } }
+
+/* ---------- Booking cards (December) ---------- */
+.booking-card .date-badge{ width: 92px; }
+.booking-card .day-range{ font-size: 1.7rem; white-space: nowrap; }
+.booking-card .date-info{ min-width: 0; }
+.booking-card .date-logo{ flex-shrink: 1; min-width: 0; max-width: 24%; height: auto; max-height: 44px; }
+.date-info .card-price{ margin-top: 10px; color: var(--cream-dim); }
+.date-info .card-price strong{ font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.35rem; color: var(--gold); margin-right: 2px; }
+.btn-sm{ padding: 10px 18px; font-size: 0.78rem; margin-top: 14px; }
+.date-info .card-note{ margin-top: 10px; font-size: 0.82rem; opacity: 0.85; }
+@media (max-width: 520px){
+  .booking-card .date-badge{ width: 78px; }
+  .booking-card .day-range{ font-size: 1.4rem; }
+  .booking-card .date-logo{ height: 22px; width: auto; max-width: none; }
+  .booking-card:has(.date-logo) .date-info h3{ padding-right: 64px; }
+}
+.nowrap{ white-space: nowrap; }
