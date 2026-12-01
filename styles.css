@@ -1,13 +1,16 @@
 :root{
-  --bg-0: #1B0F08;
-  --bg-1: #3A2415;
-  --brown-mid: #4A3222;
-  --gold: #F0C36D;
-  --gold-dim: #C9A05A;
+  /* Logo colours: #4E1F00 brown, #FFCF71 gold */
+  --bg-0: #4E1F00;
+  --bg-1: #5E2C0C;
+  --brown-mid: #6B3714;
+  --brown-deep: #3A1700;
+  --gold: #FFCF71;
+  --gold-light: #FFDD9A;
+  --gold-dim: #D9B064;
   --cream: #FDF6EC;
   --cream-dim: #E4D3B8;
-  --line: rgba(240,195,109,0.18);
-  --line-strong: rgba(240,195,109,0.32);
+  --line: rgba(255,207,113,0.18);
+  --line-strong: rgba(255,207,113,0.32);
 }
 
 *{ box-sizing: border-box; }
@@ -82,7 +85,7 @@ section{ scroll-margin-top: 84px; }
   background: var(--gold);
   color: var(--bg-0);
 }
-.btn-primary:hover{ background: #f5d18a; }
+.btn-primary:hover{ background: var(--gold-light); }
 
 .btn-outline{
   background: transparent;
@@ -96,7 +99,7 @@ section{ scroll-margin-top: 84px; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(27,15,8,0.92);
+  background: rgba(78,31,0,0.94);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
 }
@@ -165,7 +168,7 @@ section{ scroll-margin-top: 84px; }
   .nav-links a{ font-size: 0.85rem; }
 }
 
-@media (max-width: 680px){
+@media (max-width: 800px){
   .nav-links{
     position: absolute;
     top: 100%;
@@ -187,7 +190,7 @@ section{ scroll-margin-top: 84px; }
 .hero{
   padding-block: clamp(80px, 14vw, 140px) clamp(64px, 10vw, 100px);
   background:
-    radial-gradient(ellipse 70% 60% at 50% 0%, rgba(240,195,109,0.10) 0%, rgba(240,195,109,0) 60%),
+    radial-gradient(ellipse 70% 60% at 50% 0%, rgba(255,207,113,0.10) 0%, rgba(255,207,113,0) 60%),
     var(--bg-0);
 }
 .hero-inner{ max-width: 720px; }
@@ -237,7 +240,7 @@ section{ scroll-margin-top: 84px; }
   border-radius: 4px;
   border: 1px solid var(--line);
   display: block;
-  background: #2A1A0F;
+  background: var(--brown-deep);
 }
 .photo-tall{ aspect-ratio: 4 / 5; max-height: 620px; }
 
@@ -321,7 +324,7 @@ section{ scroll-margin-top: 84px; }
   border-radius: 4px;
   border: 1px solid var(--line);
   display: block;
-  background: #2A1A0F;
+  background: var(--brown-deep);
 }
 .roll-controls{
   display: flex;
@@ -345,30 +348,7 @@ section{ scroll-margin-top: 84px; }
 .roll-btn:hover{ border-color: var(--gold); color: var(--gold); }
 .roll-btn svg{ width: 18px; height: 18px; }
 
-/* ---------- Sessions / pricing ---------- */
-.tier-list{
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  border-top: 1px solid var(--line);
-}
-.tier{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding-block: 22px;
-  border-bottom: 1px solid var(--line);
-  flex-wrap: wrap;
-}
-.tier-name{ font-size: 1.05rem; color: var(--cream); margin-bottom: 4px; }
-.tier-meta{ font-size: 0.86rem; color: var(--cream-dim); }
-.tier-price{
-  font-family: 'Fraunces', Georgia, serif;
-  font-size: 1.2rem;
-  color: var(--gold);
-  white-space: nowrap;
-}
+/* ---------- Sessions ---------- */
 .sessions-cta{
   margin-top: 32px;
   display: flex;
@@ -524,7 +504,7 @@ footer{
 .lang-switch a:hover{ color: var(--gold); }
 .lang-switch [aria-current]{ color: var(--gold); }
 .lang-switch .sep{ color: var(--line-strong); padding: 0; }
-@media (max-width: 680px){
+@media (max-width: 800px){
   .nav-right{ gap: 12px; }
   .lang-switch{ border-left: none; padding-left: 0; }
 }
@@ -584,3 +564,77 @@ footer{
 }
 .reviews-cta{ margin-top: 20px; }
 @media (max-width: 480px){ .reviews-cta .btn{ width: 100%; } }
+
+
+/* ---------- Coming-soon links (form not ready yet) ---------- */
+.link-soon{ cursor: default; pointer-events: none; }
+.btn.link-soon{
+  background: transparent;
+  color: var(--cream-dim);
+  border: 1px dashed var(--line-strong);
+  opacity: 0.85;
+}
+.activate .link-soon{ color: var(--cream-dim); font-style: italic; }
+
+/* ---------- December workshops ---------- */
+.small-print{ margin-top: 28px; }
+.small-print .price-head{ margin-top: 0; }
+.small-print ul{ margin: 0; padding-left: 18px; }
+.small-print li{ font-size: 0.84rem; line-height: 1.6; color: var(--cream-dim); margin-bottom: 4px; }
+
+/* ---------- Gift vouchers ---------- */
+.pack-grid{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+@media (max-width: 620px){ .pack-grid{ grid-template-columns: 1fr; } }
+.pack-card{
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 26px;
+  background: var(--bg-1);
+  text-align: center;
+}
+.pack-card h3{ font-size: 1.2rem; color: var(--cream); }
+.pack-price{ font-family: 'Fraunces', Georgia, serif; font-size: 2.4rem; line-height: 1.1; color: var(--gold); margin: 12px 0 6px; }
+.pack-spots{ margin: 0; font-size: 0.82rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-dim); }
+@media (max-width: 620px){
+  .pack-card{ display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name price" "spots price"; text-align: left; align-items: center; padding: 18px 20px; column-gap: 16px; }
+  .pack-card h3{ grid-area: name; }
+  .pack-price{ grid-area: price; margin: 0; font-size: 2rem; }
+  .pack-spots{ grid-area: spots; margin-top: 4px; }
+}
+.gift-cta{ margin-top: 24px; }
+@media (max-width: 480px){ .gift-cta .btn{ width: 100%; } }
+.conditions{ margin-top: 28px; border-top: 1px solid var(--line); padding-top: 16px; max-width: 680px; }
+.conditions summary{
+  cursor: pointer;
+  font-size: 0.78rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+}
+.conditions summary:hover{ color: var(--gold); }
+.conditions ul{ margin: 14px 0 0; padding-left: 18px; }
+.conditions li{ font-size: 0.86rem; line-height: 1.6; color: var(--cream-dim); margin-bottom: 4px; }
+.activate{ margin: 18px 0 0; font-size: 0.88rem; color: var(--cream-dim); }
+.activate a{ color: var(--gold); }
+
+.dates-grid-3{ grid-template-columns: 1fr; gap: 12px; }
+.dates-grid-3 .date-logo{ align-self: flex-start; }
+.date-badge-range{ width: 92px; }
+.date-badge-range .day{ font-size: 1.7rem; white-space: nowrap; }
+.date-info .btn-sm{ padding: 10px 18px; font-size: 0.78rem; margin-top: 14px; }
+.date-info .card-note{ margin-top: 10px; font-size: 0.82rem; opacity: 0.85; }
+@media (max-width: 520px){
+  .date-badge-range{ width: 78px; }
+  .date-badge-range .day{ font-size: 1.4rem; }
+  .dates-grid-3 .date-card:has(.date-logo) .date-info h3{ padding-right: 64px; }
+}
+@media (max-width: 520px){
+  .dates-grid-3 .date-logo{ height: 22px; width: auto; max-width: none; }
+}
