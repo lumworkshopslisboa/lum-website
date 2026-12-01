@@ -83,3 +83,19 @@
     });
   });
 })();
+
+// Booking & voucher buttons: links come from window.LUM_LINKS (defined in the page <head>).
+// A link that is still empty or a {{PLACEHOLDER}} stays greyed out as "coming soon".
+(function(){
+  var links = window.LUM_LINKS || {};
+  document.querySelectorAll('[data-link]').forEach(function(el){
+    var url = (links[el.getAttribute('data-link')] || '').trim();
+    if(!/^https?:\/\//i.test(url)) return; // not ready: keep the "coming soon" state from the HTML
+    el.href = url;
+    el.target = '_blank';
+    el.rel = 'noopener';
+    el.removeAttribute('aria-disabled');
+    el.classList.remove('link-soon');
+    el.textContent = el.getAttribute('data-label');
+  });
+})();
