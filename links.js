@@ -6,7 +6,7 @@
    ============================================================ */
 window.LUM_LINKS = {
   MARVILA_FORM_URL:            'https://forms.gle/6yysZsaBNPsJ1yg29',
-  KUBE_FORM_URL:               '',  // not created yet: button shows "Booking opens soon"
+  KUBE_FORM_URL:               'https://forms.gle/jXYubSfmboeAjatW6',
   VOUCHER_ORDER_FORM_URL:      '',
   VOUCHER_ACTIVATION_FORM_URL: ''
 };
