@@ -5,7 +5,6 @@
    (greyed out, not clickable) until you fill it in.
    ============================================================ */
 window.LUM_LINKS = {
-  MARVILA_FORM_URL:            'https://forms.gle/6yysZsaBNPsJ1yg29',
   KUBE_FORM_URL:               'https://forms.gle/jXYubSfmboeAjatW6',
   VOUCHER_ORDER_FORM_URL:      'https://forms.gle/qfzSiwfYDZmrFuVS8'
 };
